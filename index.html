@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EquaLife – Home</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-gradient-to-br from-purple-100 via-purple-50 to-purple-100">
+
+<!-- NAVBAR -->
+<nav class="bg-white/80 backdrop-blur-md border-b border-purple-100 sticky top-0 z-50 shadow-sm">
+    <div class="max-w-7xl mx-auto px-6 py-4">
+        <div class="flex items-center justify-between">
+            <div class="text-2xl font-bold bg-gradient-to-r from-purple-600 to-purple-400 bg-clip-text text-transparent">
+                EquaLife
+            </div>
+            <div class="flex gap-8">
+                <a href="index.html" class="text-purple-600 font-semibold hover:text-purple-700 transition-colors">Home</a>
+                <a href="privacy.html" class="text-gray-600 hover:text-purple-600 transition-colors">Privacy Policy</a>
+                <a href="delete-account.html" class="text-gray-600 hover:text-purple-600 transition-colors">Delete Account</a>
+            </div>
+        </div>
+    </div>
+</nav>
+
+<!-- HEADER -->
+<header class="min-h-screen flex items-center justify-center px-6 relative overflow-hidden">
+    <!-- Decorative Elements -->
+    <div class="absolute inset-0 overflow-hidden">
+        <div class="absolute top-20 left-10 w-72 h-72 bg-purple-300 rounded-full mix-blend-multiply filter blur-xl opacity-30 animate-blob"></div>
+        <div class="absolute top-40 right-10 w-72 h-72 bg-purple-400 rounded-full mix-blend-multiply filter blur-xl opacity-30 animate-blob animation-delay-2000"></div>
+        <div class="absolute bottom-20 left-1/2 w-72 h-72 bg-purple-200 rounded-full mix-blend-multiply filter blur-xl opacity-30 animate-blob animation-delay-4000"></div>
+    </div>
+    
+    <div class="max-w-5xl mx-auto text-center relative z-10 py-20">
+        <div class="mb-8">
+            <div class="inline-block px-6 py-3 bg-purple-100 rounded-full border border-purple-200 mb-6">
+                <span class="text-purple-700 font-semibold text-sm">AI-Powered Health Planner</span>
+            </div>
+        </div>
+        
+        <h1 class="text-7xl md:text-8xl font-bold bg-gradient-to-r from-purple-600 via-purple-500 to-purple-400 bg-clip-text text-transparent mb-8 leading-tight">
+            EquaLife
+        </h1>
+        
+        <p class="text-2xl md:text-3xl text-gray-700 leading-relaxed mb-8 font-light">
+            Smart AI-Based Life Planner
+        </p>
+        
+        <p class="text-xl md:text-2xl text-gray-600 leading-relaxed mb-12 max-w-3xl mx-auto">
+            SENOPATI Machine Learning for Healthy Student Routines
+        </p>
+        
+        <div class="flex flex-col sm:flex-row gap-6 justify-center items-center">
+            <a href="https://github.com/fuhuavl/EquaLife_REV" target="_blank" 
+               class="px-10 py-5 bg-gradient-to-r from-purple-600 to-purple-500 text-white text-lg font-semibold rounded-full shadow-2xl shadow-purple-400/50 hover:shadow-purple-500/60 transform hover:-translate-y-2 hover:scale-105 transition-all duration-300">
+                Download Now
+            </a>
+            
+            <a href="https://youtu.be/7QDtiHlhZVo" target="_blank" 
+               class="px-10 py-5 bg-white text-purple-600 text-lg font-semibold rounded-full border-2 border-purple-300 shadow-xl hover:bg-purple-50 hover:border-purple-400 transform hover:-translate-y-2 hover:scale-105 transition-all duration-300">
+                Watch Tutorial
+            </a>
+        </div>
+    </div>
+    
+    <style>
+        @keyframes blob {
+            0%, 100% { transform: translate(0, 0) scale(1); }
+            25% { transform: translate(20px, -50px) scale(1.1); }
+            50% { transform: translate(-20px, 20px) scale(0.9); }
+            75% { transform: translate(50px, 50px) scale(1.05); }
+        }
+        
+        .animate-blob {
+            animation: blob 7s infinite;
+        }
+        
+        .animation-delay-2000 {
+            animation-delay: 2s;
+        }
+        
+        .animation-delay-4000 {
+            animation-delay: 4s;
+        }
+    </style>
+</header>
+
+<!-- SECTION 1 -->
+<section class="py-16 px-6">
+    <div class="max-w-6xl mx-auto">
+        <div class="flex flex-col md:flex-row items-center gap-12">
+            <div class="flex-1">
+                <img src="images/login-signup.jpg" alt="Login Sign Up" class="rounded-3xl shadow-2xl shadow-purple-200/50 w-full max-w-md mx-auto">
+            </div>
+            <div class="flex-1">
+                <h2 class="text-4xl font-bold text-gray-800 mb-6">Login/Sign Up</h2>
+                <p class="text-gray-600 text-lg leading-relaxed">
+                    First, please log in. If you don't have an account yet, click Sign Up and register your account 
+                    by filling in Email, Password, and Confirm Password, then click "Create Account".  
+                    If you already have an account, simply enter your correct Email and Password.
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- SECTION 2 -->
+<section class="py-16 px-6 bg-gradient-to-r from-purple-100/60 to-purple-50/60">
+    <div class="max-w-6xl mx-auto">
+        <div class="flex flex-col md:flex-row-reverse items-center gap-12">
+            <div class="flex-1">
+                <img src="images/isi-data.jpg" alt="Fill Data" class="rounded-3xl shadow-2xl shadow-purple-200/50 w-full max-w-md mx-auto">
+            </div>
+            <div class="flex-1">
+                <h2 class="text-4xl font-bold text-gray-800 mb-6">Fill Your Data</h2>
+                <p class="text-gray-600 text-lg leading-relaxed">
+                    After successfully logging in, you will need to complete several details such as your name, age, 
+                    weight, height, and preferences. Once everything is filled in, the application is ready to use.
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- SECTION 3 -->
+<section class="py-16 px-6">
+    <div class="max-w-6xl mx-auto">
+        <div class="flex flex-col md:flex-row items-center gap-12">
+            <div class="flex-1">
+                <img src="images/masukkan-task.jpg" alt="Add Task" class="rounded-3xl shadow-2xl shadow-purple-200/50 w-full max-w-md mx-auto">
+            </div>
+            <div class="flex-1">
+                <h2 class="text-4xl font-bold text-gray-800 mb-6">Add Your Tasks</h2>
+                <p class="text-gray-600 text-lg leading-relaxed">
+                    It's time to enter tasks for the activities you want to do! You can first choose whether the task 
+                    is for today or tomorrow, or select it after clicking the button with the (+) icon.  
+                    In "Add New Task", you can set the date, month, year, start time, and end time, 
+                    then click "Save Task".  
+                    You can also use SENOPATI features by clicking "Adjust your diet", 
+                    "Adjust your sleep hour", or "Adjust your hydration".  
+                    A notification will appear — click "Ya, Jalankan" and SENOPATI will help analyze your schedule.
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- FINAL CTA SECTION -->
+<section class="py-20 px-6 bg-gradient-to-br from-purple-200 via-purple-100 to-purple-50">
+    <div class="max-w-4xl mx-auto text-center">
+        <h2 class="text-4xl font-bold text-gray-800 mb-8">Enjoy Using EquaLife!</h2>
+        
+        <div class="flex flex-col sm:flex-row gap-6 justify-center items-center">
+            <a href="https://github.com/fuhuavl/EquaLife_REV" target="_blank" 
+               class="px-8 py-4 bg-gradient-to-r from-purple-600 to-purple-500 text-white font-semibold rounded-full shadow-lg shadow-purple-300/50 hover:shadow-xl hover:shadow-purple-400/50 transform hover:-translate-y-1 transition-all duration-300">
+                Download Here
+            </a>
+            
+            <a href="https://youtu.be/7QDtiHlhZVo" target="_blank" 
+               class="px-8 py-4 bg-white text-purple-600 font-semibold rounded-full border-2 border-purple-200 shadow-lg hover:bg-purple-50 hover:border-purple-300 transform hover:-translate-y-1 transition-all duration-300">
+                YouTube Tutorial
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-purple-50 border-t border-purple-200 py-8">
+    <div class="max-w-7xl mx-auto px-6 text-center text-gray-600">
+        © 2025 EquaLife. All rights reserved.
+    </div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Account Deletion – EquaLife</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-gradient-to-br from-purple-100 via-purple-50 to-purple-100 min-h-screen">
+
+<!-- NAVBAR -->
+<nav class="bg-white/80 backdrop-blur-md border-b border-purple-100 sticky top-0 z-50 shadow-sm">
+    <div class="max-w-7xl mx-auto px-6 py-4">
+        <div class="flex items-center justify-between">
+            <div class="text-2xl font-bold bg-gradient-to-r from-purple-600 to-purple-400 bg-clip-text text-transparent">
+                EquaLife
+            </div>
+            <div class="flex gap-8">
+                <a href="index.html" class="text-gray-600 hover:text-purple-600 transition-colors">Home</a>
+                <a href="privacy.html" class="text-gray-600 hover:text-purple-600 transition-colors">Privacy Policy</a>
+                <a href="delete-account.html" class="text-purple-600 font-semibold hover:text-purple-700 transition-colors">Delete Account</a>
+            </div>
+        </div>
+    </div>
+</nav>
+
+<!-- MAIN CONTENT -->
+<main class="max-w-2xl mx-auto px-6 py-16">
+    <div class="bg-white rounded-3xl shadow-xl shadow-purple-100/50 p-12">
+        
+        <div class="text-center mb-8">
+            <div class="inline-flex items-center justify-center w-20 h-20 bg-red-100 rounded-full mb-4">
+                <svg class="w-10 h-10 text-red-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"/>
+                </svg>
+            </div>
+            <h1 class="text-4xl font-bold text-gray-800 mb-3">
+                Permanently Delete Your Account
+            </h1>
+            <p class="text-gray-600 text-lg">
+                This will permanently remove your account from EquaLife along with all associated data. This action cannot be undone.
+            </p>
+        </div>
+
+        <form action="https://formspree.io/f/mldqalro" method="POST" class="space-y-6">
+            
+            <div>
+                <label for="email" class="block text-sm font-semibold text-gray-700 mb-2">
+                    Email Address
+                </label>
+                <input 
+                    type="email" 
+                    id="email"
+                    name="email" 
+                    placeholder="your@email.com" 
+                    required
+                    class="w-full px-4 py-3 rounded-xl border border-purple-200 focus:border-purple-400 focus:ring-4 focus:ring-purple-100 outline-none transition-all text-gray-700"
+                >
+            </div>
+
+            <div>
+                <label for="password" class="block text-sm font-semibold text-gray-700 mb-2">
+                    Password
+                </label>
+                <input 
+                    type="password" 
+                    id="password"
+                    name="password" 
+                    placeholder="Enter your password" 
+                    required
+                    class="w-full px-4 py-3 rounded-xl border border-purple-200 focus:border-purple-400 focus:ring-4 focus:ring-purple-100 outline-none transition-all text-gray-700"
+                >
+            </div>
+
+            <div class="bg-red-50 border border-red-200 rounded-xl p-4">
+                <div class="flex items-start">
+                    <svg class="w-5 h-5 text-red-600 mt-0.5 mr-3 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                        <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zM8.707 7.293a1 1 0 00-1.414 1.414L8.586 10l-1.293 1.293a1 1 0 101.414 1.414L10 11.414l1.293 1.293a1 1 0 001.414-1.414L11.414 10l1.293-1.293a1 1 0 00-1.414-1.414L10 8.586 8.707 7.293z" clip-rule="evenodd"/>
+                    </svg>
+                    <div class="text-sm text-red-800">
+                        <p class="font-semibold mb-1">Warning: This action is irreversible</p>
+                        <p>All your data, preferences, and account information will be permanently deleted and cannot be recovered.</p>
+                    </div>
+                </div>
+            </div>
+
+            <button 
+                type="submit"
+                class="w-full px-6 py-4 bg-gradient-to-r from-red-600 to-red-500 text-white font-semibold rounded-xl shadow-lg shadow-red-300/50 hover:shadow-xl hover:shadow-red-400/50 transform hover:-translate-y-0.5 transition-all duration-300"
+            >
+                Permanently Delete Account
+            </button>
+
+            <div class="text-center">
+                <a href="index.html" class="text-purple-600 hover:text-purple-700 font-medium transition-colors">
+                    Cancel and Return Home
+                </a>
+            </div>
+
+        </form>
+
+    </div>
+</main>
+
+<!-- FOOTER -->
+<footer class="bg-white border-t border-purple-100 py-8 mt-16">
+    <div class="max-w-7xl mx-auto px-6 text-center text-gray-500">
+        © 2025 EquaLife. All rights reserved.
+    </div>
+</footer>
+
+</body>
+</html>
