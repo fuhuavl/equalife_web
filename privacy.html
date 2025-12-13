@@ -23,14 +23,41 @@
             <div class="text-2xl font-bold bg-gradient-to-r from-purple-600 to-purple-400 bg-clip-text text-transparent">
                 EquaLife
             </div>
-            <div class="flex gap-8">
+            
+            <!-- Desktop Menu -->
+            <div class="hidden md:flex gap-8">
                 <a href="index.html" class="text-gray-600 hover:text-purple-600 transition-colors">Home</a>
                 <a href="privacy.html" class="text-purple-600 font-semibold hover:text-purple-700 transition-colors">Privacy Policy</a>
                 <a href="delete-account.html" class="text-gray-600 hover:text-purple-600 transition-colors">Delete Account</a>
             </div>
+            
+            <!-- Mobile Menu Button -->
+            <button id="mobileMenuBtn" class="md:hidden text-gray-600 hover:text-purple-600 focus:outline-none">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                </svg>
+            </button>
+        </div>
+        
+        <!-- Mobile Menu -->
+        <div id="mobileMenu" class="hidden md:hidden pt-4 pb-2">
+            <div class="flex flex-col gap-3">
+                <a href="index.html" class="text-gray-600 hover:text-purple-600 transition-colors py-2">Home</a>
+                <a href="privacy.html" class="text-purple-600 font-semibold hover:text-purple-700 transition-colors py-2">Privacy Policy</a>
+                <a href="delete-account.html" class="text-gray-600 hover:text-purple-600 transition-colors py-2">Delete Account</a>
+            </div>
         </div>
     </div>
 </nav>
+
+<script>
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    
+    mobileMenuBtn.addEventListener('click', () => {
+        mobileMenu.classList.toggle('hidden');
+    });
+</script>
 
 <!-- MAIN CONTENT -->
 <main class="max-w-4xl mx-auto px-6 py-16">
