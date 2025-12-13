@@ -23,17 +23,44 @@
             <div class="text-2xl font-bold bg-gradient-to-r from-purple-600 to-purple-400 bg-clip-text text-transparent">
                 EquaLife
             </div>
-            <div class="flex gap-8">
+            
+            <!-- Desktop Menu -->
+            <div class="hidden md:flex gap-8">
                 <a href="index.html" class="text-purple-600 font-semibold hover:text-purple-700 transition-colors">Home</a>
                 <a href="privacy.html" class="text-gray-600 hover:text-purple-600 transition-colors">Privacy Policy</a>
                 <a href="delete-account.html" class="text-gray-600 hover:text-purple-600 transition-colors">Delete Account</a>
+            </div>
+            
+            <!-- Mobile Menu Button -->
+            <button id="mobileMenuBtn" class="md:hidden text-gray-600 hover:text-purple-600 focus:outline-none">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                </svg>
+            </button>
+        </div>
+        
+        <!-- Mobile Menu -->
+        <div id="mobileMenu" class="hidden md:hidden pt-4 pb-2">
+            <div class="flex flex-col gap-3">
+                <a href="index.html" class="text-purple-600 font-semibold hover:text-purple-700 transition-colors py-2">Home</a>
+                <a href="privacy.html" class="text-gray-600 hover:text-purple-600 transition-colors py-2">Privacy Policy</a>
+                <a href="delete-account.html" class="text-gray-600 hover:text-purple-600 transition-colors py-2">Delete Account</a>
             </div>
         </div>
     </div>
 </nav>
 
+<script>
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    
+    mobileMenuBtn.addEventListener('click', () => {
+        mobileMenu.classList.toggle('hidden');
+    });
+</script>
+
 <!-- HEADER -->
-<header class="min-h-screen flex items-center justify-center px-6 relative overflow-hidden">
+<header class="min-h-screen flex items-center justify-center px-4 sm:px-6 relative overflow-hidden">
     <!-- Decorative Elements -->
     <div class="absolute inset-0 overflow-hidden">
         <div class="absolute top-20 left-10 w-72 h-72 bg-purple-300 rounded-full mix-blend-multiply filter blur-xl opacity-30 animate-blob"></div>
@@ -41,33 +68,33 @@
         <div class="absolute bottom-20 left-1/2 w-72 h-72 bg-purple-200 rounded-full mix-blend-multiply filter blur-xl opacity-30 animate-blob animation-delay-4000"></div>
     </div>
     
-    <div class="max-w-5xl mx-auto text-center relative z-10 py-20">
-        <div class="mb-8">
-            <div class="inline-block px-6 py-3 bg-purple-100 rounded-full border border-purple-200 mb-6">
-                <span class="text-purple-700 font-semibold text-sm">AI-Powered Health Planner</span>
+    <div class="max-w-5xl mx-auto text-center relative z-10 w-full">
+        <div class="mb-6 sm:mb-8">
+            <div class="inline-block px-4 sm:px-6 py-2 sm:py-3 bg-purple-100 rounded-full border border-purple-200 mb-4 sm:mb-6">
+                <span class="text-purple-700 font-semibold text-xs sm:text-sm">✨ AI-Powered Health Planner</span>
             </div>
         </div>
         
-        <h1 class="text-7xl md:text-8xl font-bold bg-gradient-to-r from-purple-600 via-purple-500 to-purple-400 bg-clip-text text-transparent mb-8 leading-tight">
+        <h1 class="text-5xl sm:text-6xl md:text-7xl lg:text-8xl font-bold bg-gradient-to-r from-purple-600 via-purple-500 to-purple-400 bg-clip-text text-transparent mb-6 sm:mb-8 leading-tight px-4">
             EquaLife
         </h1>
         
-        <p class="text-2xl md:text-3xl text-gray-700 leading-relaxed mb-8 font-light">
+        <p class="text-lg sm:text-xl md:text-2xl lg:text-3xl text-gray-700 leading-relaxed mb-4 sm:mb-6 md:mb-8 font-light px-4">
             Smart AI-Based Life Planner
         </p>
         
-        <p class="text-xl md:text-2xl text-gray-600 leading-relaxed mb-12 max-w-3xl mx-auto">
+        <p class="text-base sm:text-lg md:text-xl lg:text-2xl text-gray-600 leading-relaxed mb-8 sm:mb-10 md:mb-12 max-w-3xl mx-auto px-4">
             SENOPATI Machine Learning for Healthy Student Routines
         </p>
         
-        <div class="flex flex-col sm:flex-row gap-6 justify-center items-center">
+        <div class="flex flex-col sm:flex-row gap-4 sm:gap-6 justify-center items-center px-4">
             <a href="https://github.com/fuhuavl/EquaLife_REV" target="_blank" 
-               class="px-10 py-5 bg-gradient-to-r from-purple-600 to-purple-500 text-white text-lg font-semibold rounded-full shadow-2xl shadow-purple-400/50 hover:shadow-purple-500/60 transform hover:-translate-y-2 hover:scale-105 transition-all duration-300">
+               class="w-full sm:w-auto px-8 sm:px-10 py-4 sm:py-5 bg-gradient-to-r from-purple-600 to-purple-500 text-white text-base sm:text-lg font-semibold rounded-full shadow-2xl shadow-purple-400/50 hover:shadow-purple-500/60 transform hover:-translate-y-2 hover:scale-105 transition-all duration-300">
                 Download Now
             </a>
             
             <a href="https://youtu.be/7QDtiHlhZVo" target="_blank" 
-               class="px-10 py-5 bg-white text-purple-600 text-lg font-semibold rounded-full border-2 border-purple-300 shadow-xl hover:bg-purple-50 hover:border-purple-400 transform hover:-translate-y-2 hover:scale-105 transition-all duration-300">
+               class="w-full sm:w-auto px-8 sm:px-10 py-4 sm:py-5 bg-white text-purple-600 text-base sm:text-lg font-semibold rounded-full border-2 border-purple-300 shadow-xl hover:bg-purple-50 hover:border-purple-400 transform hover:-translate-y-2 hover:scale-105 transition-all duration-300">
                 Watch Tutorial
             </a>
         </div>
